@@ -10,3 +10,7 @@ I'm a Data & AI master's student at INPT in Morocco. I like building things end 
 ### Mostly working with
 
 Python, TypeScript, SQL, PyTorch, Kafka, Spark and Docker.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/adamaitoufkir/) · [X](https://x.com/adamofkr)
